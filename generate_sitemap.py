@@ -7,7 +7,7 @@ def generate_sitemap(base_url, output_file='sitemap.xml', html_dir='.'):
     Generates a sitemap.xml file by scanning for HTML files.
 
     Args:
-        base_url (str): The base URL of your website (e.g., "https://showsome.skin.whispr.dev/").
+        base_url (str): The base URL of your website (e.g., "https://dailystonks.org/").
         output_file (str): The name of the sitemap file to generate.
         html_dir (str): The directory to scan for HTML files. Defaults to current directory.
     """
@@ -70,16 +70,16 @@ def generate_sitemap(base_url, output_file='sitemap.xml', html_dir='.'):
 
 if __name__ == "__main__":
     # IMPORTANT: Replace with your actual base URL
-    YOUR_BASE_URL = "https://showsome.skin.whispr.dev/"
+    YOUR_BASE_URL = "https://dailystonks.org/"
 
     # Assuming your HTML files are in the same directory as this script, or in subdirectories
     # If your HTML files are in a 'public' or 'site' folder, adjust html_dir accordingly:
     # Example: generate_sitemap(YOUR_BASE_URL, html_dir='path/to/your/html/files')
     
-    # For your setup (HTML files directly in D:\osint\ultidork\code or its subfolders):
-    # If you run this script from D:\osint\ultidork\code\, use '.' for html_dir
-    # If your HTML files are in D:\osint\ultidork\code\public, use 'public'
+    # For your setup (HTML files directly in \opt\dailystonks.org\public or its subfolders):
+    # If you run this script from \opt\dailystonks.org\code\, use '.' for html_dir
+    # If your HTML files are in \opt\dailystonks.org\public\, use 'public'
     
-    # Assuming your HTML files are within 'D:\osint\ultidork\code'
-    # and you will run this script from 'D:\osint\ultidork\code'
+    # Assuming your HTML files are within '\opt\dailystonks.org\public'
+    # and you will run this script from '\opt\dailystonks\'
     generate_sitemap(YOUR_BASE_URL, html_dir='.')
